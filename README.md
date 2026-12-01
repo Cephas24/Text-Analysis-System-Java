@@ -124,23 +124,28 @@ This project applies several OOP concepts:
 
 The project is organized into several classes, each responsible for a specific task.
 
-```text
-TextAnalysisSystem/
-│
-├── Main.java
-│
-├── Analyzer.java
-│
-├── TextAnalyse.java
-│
-├── FrequencyAnalyzer.java
-│
-├── SimilarityAnalyzer.java
-│
-├── ReadabilityAnalyzer.java
-│
-└── Detector.java
-```
+src/
+└── main/
+    ├── java/
+    │   └── com/
+    │       └── analyzer/
+    │           ├── Main.java
+    │           │
+    │           ├──Analyzer.java 
+    │           │ 
+    │           │
+    │           ├── TextAnalyse.java
+    │           │   
+    │           │
+    │           |
+    │           ├── FrequencyAnalyzer.java
+    │           ├── SimilarityAnalyzer.java
+    │           |── ReadabilityAnalyzer.java
+    │           │
+    │           └──Detector.java
+    │             
+    │
+    └── resources/
 
 ### Class Responsibilities
 
